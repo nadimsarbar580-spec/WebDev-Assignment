@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programming Pathshala – Code Every Day with Vivek</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#" class="logo">
+      <div class="logo-icon">P</div>
+      <div class="logo-text">Programming<br>Pathshala</div>
+    </a>
+    <ul class="nav-links">
+      <li>
+        <a href="#">Fellowship Program</a>
+        <span class="sub">Launch Tech Career</span>
+      </li>
+      <li>
+        <a href="#">Renaissance</a>
+        <span class="sub">Interview Preparation</span>
+      </li>
+      <li>
+        <a href="#">Certification Courses ▾</a>
+        <span class="sub">In-Demand Skills</span>
+      </li>
+      <li>
+        <a href="#">Resources ▾</a>
+        <span class="sub">Free Learning</span>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero-wrap">
+    <div class="hero">
+      <div class="hero-left">
+        <div class="badge">🚀 Build Skills For Free</div>
+        <h1>Code Every Day<br>with Vivek</h1>
+        <p class="hero-tagline">
+          <span>Learn What Matters.</span> Sharpen Your Skills<span>.</span> Stay Relevant<span>.</span>
+        </p>
+        <div class="tags">
+          <span class="tag">1% Better Everyday</span>
+          <span class="tag">Improve Problem-Solving</span>
+          <span class="tag">Unlock Career Accelerators</span>
+          <span class="tag">Earn Karma Points</span>
+          <span class="tag">Community Support</span>
+        </div>
+      </div>
+
+      <div class="signup-card">
+        <div class="tab-row">
+          <button class="tab-btn active" onclick="switchTab(this)">Sign Up</button>
+          <button class="tab-btn" onclick="switchTab(this)">Log In</button>
+        </div>
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" placeholder="Enter full name">
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="Enter email address">
+        </div>
+        <div class="form-group">
+          <label>WhatsApp Number</label>
+          <div class="phone-row">
+            <div class="flag-select">🇮🇳 ▾</div>
+            <input type="tel" placeholder="Enter 10-digit number">
+          </div>
+          <div class="spam-note">We have a strict no-spam policy.</div>
+        </div>
+        <div class="form-group">
+          <label>Create Password</label>
+          <input type="password" placeholder="Create a password (min. 6 characters)">
+        </div>
+        <button class="cta-btn">Start Coding Now! 🚀</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-sep"></div>
+
+  <!-- INSTRUCTOR -->
+  <section class="instructor-section">
+    <h2>Learn with <em>Industry Experienced Instructor</em></h2>
+    <div class="underline-bar"></div>
+    <div class="instructor-card">
+      <div class="instructor-avatar">V</div>
+      <div class="instructor-bio">
+        <p>
+          Vivek has taught <strong>20,000+ students</strong> through on campus workshops and online courses
+          on interview preparation. After graduating from <strong>IIT</strong>, he worked at <strong>Amazon</strong>
+          for three years, handling high-scale systems. He is loved by his students for his lucid in-depth
+          explanations and ability to make people think through problems.
+        </p>
+        <div class="instructor-badge">
+          <span>Vivekanand Vivek</span>
+          <span>·</span>
+          <span>Ex-SDE <span class="amazon-text">amazon</span></span>
+          <span>·</span>
+          <span>IIT BHU Alumni</span>
+          <span>in</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-section">
+    <h2>How does it work?</h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="step-label">Step 1</span>
+        <div class="step-icon">💻</div>
+        <p>Join in for Live Sessions</p>
+      </div>
+      <div class="step-card">
+        <span class="step-label">Step 2</span>
+        <div class="step-icon">🧩</div>
+        <p>Indulge in Problem Solving</p>
+      </div>
+      <div class="step-card">
+        <span class="step-label">Step 3</span>
+        <div class="step-icon">🤝</div>
+        <p>Invite Friends &amp; earn Karma Points</p>
+      </div>
+      <div class="step-card">
+        <span class="step-label">Step 4</span>
+        <div class="step-icon">🚀</div>
+        <p>Unlock Career Accelerators</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- CAREER ACCELERATORS -->
+  <section class="career-section">
+    <h2>Career Accelerators</h2>
+    <div class="career-grid">
+
+      <div class="career-card seeker">
+        <div class="career-card-top">
+          <span class="tier-badge">Seeker</span>
+          <div class="career-card-img">📋</div>
+        </div>
+        <div class="career-card-bottom">
+          <h3>Coding Assessment</h3>
+          <button class="unlock-btn">Invite +5 friend to unlock</button>
+        </div>
+      </div>
+
+      <div class="career-card apprentice">
+        <div class="career-card-top">
+          <span class="tier-badge">Apprentice</span>
+          <div class="discount-badge">
+            <div class="pct">40%</div>
+            <div class="disc-label">Discount</div>
+          </div>
+        </div>
+        <div class="career-card-bottom">
+          <h3>Renaissance Course</h3>
+          <button class="unlock-btn">Invite +10 friend to unlock</button>
+        </div>
+      </div>
+
+      <div class="career-card disciple">
+        <div class="career-card-top">
+          <span class="tier-badge">Disciple</span>
+          <div class="career-card-img">📄</div>
+        </div>
+        <div class="career-card-bottom">
+          <h3>Resume Review</h3>
+          <button class="unlock-btn">Invite +10 friend to unlock</button>
+        </div>
+      </div>
+
+      <div class="career-card sage">
+        <div class="career-card-top">
+          <span class="tier-badge">Sage</span>
+          <div class="free-badge">
+            <div class="free-text">FREE</div>
+            <div class="month">1 Month</div>
+          </div>
+        </div>
+        <div class="career-card-bottom">
+          <h3>Renaissance Course</h3>
+          <button class="unlock-btn">Invite +10 friend to unlock</button>
+        </div>
+      </div>
+
+      <div class="career-card monk">
+        <div class="career-card-top">
+          <span class="tier-badge">Monk</span>
+          <div class="career-card-img">🎯</div>
+        </div>
+        <div class="career-card-bottom">
+          <h3>1 Mock Interview</h3>
+          <button class="unlock-btn">Invite +10 friend to unlock</button>
+        </div>
+      </div>
+
+      <div class="career-card highlight">
+        <div class="career-card-top">
+          <span class="tier-badge gold-badge">Vivek &amp; Anoop</span>
+          <div class="mentor-photo">👨‍💻 👨‍🏫</div>
+        </div>
+        <div class="career-card-bottom">
+          <h3>Mentorship with Founders</h3>
+          <button class="unlock-btn gold">Invite +100 friend to unlock</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>About Us</h4>
+        <ul>
+          <li><a href="#">Join our Community</a></li>
+          <li><a href="#">Success Stories</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Refund Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Popular Programs</h4>
+        <div class="footer-program-item">
+          <div class="fp-thumb blue">🏆</div>
+          <span class="fp-name">Tech Fellowship Program</span>
+        </div>
+        <div class="footer-program-item">
+          <div class="fp-thumb yellow">⚡</div>
+          <span class="fp-name">Renaissance for Top Tech Companies</span>
+        </div>
+        <div class="footer-program-item">
+          <div class="fp-thumb dark">🖥️</div>
+          <span class="fp-name">Low Level Design &amp; Concurrency</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>More Courses</h4>
+        <ul>
+          <li><a href="#">Backend Development with Java Spring Boot</a></li>
+          <li><a href="#">Data Structures &amp; Algorithms Essential</a></li>
+          <li><a href="#">Become a Python Expert</a></li>
+          <li><a href="#">Begin with Programming in C++</a></li>
+          <li><a href="#">Frontend Engineering Pro</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <span>+91 9877723495</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <span>514, Iconic Corenthum Tower, Noida Sector 62, Noida.</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <span>help@programmingpathshala.com</span>
+        </div>
+        <h4 class="social-heading">Social Links</h4>
+        <div class="social-row">
+          <a href="#" class="social-btn">▶</a>
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">in</a>
+          <a href="#" class="social-btn">f</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      All Right Reserved with ©Programming Pathshala
+    </div>
+  </footer>
+
+  <script>
+    function switchTab(btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
